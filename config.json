@@ -1,0 +1,43 @@
+{
+    "Images": [
+        ".svg",
+        ".gif",
+        ".png",
+        ".heic",
+        ".jpg"
+    ],
+    "Videos": [
+        ".mp4",
+        ".mov"
+    ],
+    "Audio": [
+        ".m4a"
+    ],
+    "Documents": [
+        ".pdf",
+        ".txt",
+        ".docx",
+        ".pptx",
+        ".md",
+        ".html",
+        ".ics",
+        ".xlsx"
+    ],
+    "Archives": [
+        ".zip",
+        ".tar",
+        ".gz"
+    ],
+    "Installers": [
+        ".dmg"
+    ],
+    "Applications": [
+        ".app"
+    ],
+    "Development": [
+        ".py",
+        ".pyc",
+        ".pcap",
+        ".ova"
+    ]
+}
